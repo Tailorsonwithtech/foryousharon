@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<!-- saved from url=(0050)file:///C:/Users/chukz/OneDrive/Desktop/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Sharon ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      color: white;
+      text-align: center;
+    }
+
+    nav {
+      background: rgba(0,0,0,0.3);
+      padding: 15px;
+      position: sticky;
+      top: 0;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 60px 20px;
+      min-height: 100vh;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.7;
+    }
+
+    .heart {
+      font-size: 5rem;
+      animation: pulse 1s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      background: white;
+      color: #ff4b6e;
+      font-size: 1rem;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #ffe6eb;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 30px;
+      padding: 0 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .letter {
+      margin-top: 30px;
+      font-style: italic;
+      line-height: 1.8;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="file:///C:/Users/chukz/OneDrive/Desktop/index.html#home">Home</a>
+    <a href="file:///C:/Users/chukz/OneDrive/Desktop/index.html#gallery">Her Pictures</a>
+    <a href="file:///C:/Users/chukz/OneDrive/Desktop/index.html#love">I Love You</a>
+  </nav>
+
+  <section id="home">
+    <h1>Welcome My Love Sharon ❤️</h1>
+    <p>
+      This little space on the internet was created just for you.  
+      A place where my heart speaks freely about how much you mean to me.  
+      You are not just special… you are everything I ever prayed for.
+    </p>
+  </section>
+
+  <section id="gallery">
+    <h1>My Beautiful Sharon 📸</h1>
+    <p>Every picture of you is a reminder of how lucky I am ❤️</p>
+
+    <div class="gallery">
+      <img src="./For Sharon ❤️_files/1d3ff094-9dfd-431c-b6dd-50376818ccd1.jpg" alt="Sharon">
+      <img src="./For Sharon ❤️_files/9fbbdbbe-2e6d-4e88-a6a5-348105b434e5.jpg" alt="Sharon">
+      <img src="./For Sharon ❤️_files/397b979b-2a33-497a-8441-e9788460e998.jpg" alt="Sharon">
+      <img src="./For Sharon ❤️_files/b330a4cd-b408-4d16-97dc-43cae18bafaf.jpg" alt="Sharon">
+      <img src="./For Sharon ❤️_files/IMG_0222.JPEG" alt="Sharon">
+    </div>
+  </section>
+
+  <section id="love">
+    <h1>I Love You ❤️</h1>
+    <div class="heart">❤️</div>
+
+    <p class="letter">
+      My Dearest Sharon,  
+      <br><br>
+      Loving you is the most beautiful thing that has ever happened to me.  
+      You came into my life and changed everything in the most magical way.  
+      Your smile lights up my darkest days, and your voice is my favorite sound in the world.  
+      <br><br>
+      Sometimes I sit and wonder how I got so lucky to have someone like you.  
+      You are kind, beautiful, strong, and full of life… and every moment I spend with you feels like a dream I never want to wake up from.  
+      <br><br>
+      I want you to know that no matter what happens, I will always stand by you.  
+      I will choose you again and again, every single day, without hesitation.  
+      You are my peace, my joy, my forever.  
+      <br><br>
+      If love had a face, it would look like you.  
+      If happiness had a name, it would be Sharon.  
+      <br><br>
+      I love you more than words could ever explain ❤️
+    </p>
+
+    <p id="loveText">
+      You are my today and all of my tomorrows ❤️
+    </p>
+
+    <button onclick="changeMessage()">Click for More Love 💕</button>
+  </section>
+
+  <script>
+    const messages = [
+      "You are my today and all of my tomorrows ❤️",
+      "Every moment with you feels like a dream 💖",
+      "I will always choose you, over and over again 💕",
+      "You are the reason I smile every day 😊",
+      "My love for you grows stronger every second ❤️",
+      "You are my peace in every storm ❤️",
+      "Forever isn't enough with you 💞"
+    ];
+
+    function changeMessage() {
+      const text = document.getElementById('loveText');
+      const random = messages[Math.floor(Math.random() * messages.length)];
+      text.innerText = random;
+    }
+  </script>
+
+
+</body></html>
